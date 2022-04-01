@@ -1,1 +1,1 @@
-Welcome to the Rainbowium wiki!
+Hello, this is wiki of Rainbowium. I will guide you how Rainbowium works.# ## ### 
