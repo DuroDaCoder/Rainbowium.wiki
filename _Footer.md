@@ -1,28 +1,3 @@
-### SETUP
-------------------
-You must have game updated, or it will cause trouble. !!!
-
-1. To setup you need to run Setup.bat
-2. Then run Run.bat
-
->(If you have problems, feel free to contact me here: roberthajduk1234@gmail.com)
-
-![image](https://user-images.githubusercontent.com/48152410/149362168-80133035-8e59-4bac-8a5f-767340fb3b48.png)
->If you see this, just click 'More info' and then 'Run anyway'
-
-You must set up Python as default!!!:
-
->Right click *.py
-
->Click 'Open with'
-
->Click Choose another app
-
->Click on Python and click 'Always use this app to open .py files'
-
->Click 'Ok'
-
-
 ### Game Requirements
 ------------------
 >You must have DOC character unlocked, you get the most renown while playing for him.
