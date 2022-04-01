@@ -1,7 +1,11 @@
 You must have game updated, or it will cause trouble. !!!
 
+>Source code setup:
 1. To setup you need to run Setup.bat
 2. Then run Run.bat
+
+>Compiled Version Setup:
+1. It is click-to-run, just open it on Windows and have game updated.
 
 >(If you have problems, feel free to contact me here: roberthajduk1234@gmail.com)
 
