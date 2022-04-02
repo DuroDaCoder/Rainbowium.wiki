@@ -7,6 +7,7 @@ ___
 ___
 >Compiled Version Setup:
 1. It is click-to-run, just open it on Windows and have game updated.
+
 (If you want to delete config, just press enter when launched Rainbowium.)
 
 (If you have problems, feel free to contact me here: roberthajduk1234@gmail.com)
