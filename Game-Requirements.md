@@ -1,7 +1,7 @@
 ___
 (Steam and Ubisoft Connect are now supported.)
 ___
-**English language, 1920 x 1080 resolution, 16:9 Aspect Ratio (Default), and Borderless/Fullscreen is required. (This will always be needed, but you can add your own screenshots with the same name in the assets folder, it will fix the issue.)**
+**English language; 1920 x 1080 resolution; 16:9 Aspect Ratio (Default); HUD Display Area and Menu Display Area on "100" (You can find the setting in Settings - Display); and Borderless/Fullscreen is required. (This will always be needed, but you can add your screenshots with the same name in the assets folder, it will fix the issue.)**
 ___
 What can you expect after running the script? 
 1. A window will pop up - Minimize the window and don't move your mouse and don't click anything on the keyboard while entire farming.
